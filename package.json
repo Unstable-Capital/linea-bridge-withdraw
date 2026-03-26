@@ -1,0 +1,20 @@
+{
+  "name": "@unstable-capital/linea-bridge-withdraw",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "withdraw": "tsx src/withdraw.ts",
+    "status": "tsx src/status.ts",
+    "claim": "tsx src/claim.ts"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "viem": "^2.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
