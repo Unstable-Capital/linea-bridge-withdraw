@@ -29,7 +29,7 @@ export const l1Chain = {
 // ----- Contract addresses -----
 
 export const L2_TOKEN_BRIDGE = "0x353012dc4a9A6cF55c941bADC267f82004A8ceB9" as const;
-export const L2_MESSAGE_SERVICE = "0x508Ca82Df566DCD1b0de8296E70a96332cd644ec" as const;
+export const L2_MESSAGE_SERVICE = "0x508Ca82Df566dCD1B0DE8296e70a96332cD644ec" as const;
 export const L1_LINEA_ROLLUP = "0xd19d4B5d358258f05D7B411E21A1460D11B0876F" as const;
 export const L1_TOKEN_BRIDGE = "0x051F1D88f0aF5763fB888eC4378b4D8B29ea3319" as const;
 
